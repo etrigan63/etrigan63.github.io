@@ -15,9 +15,10 @@ featureimage: "/images/thoughts-fujifilm-gfx100rf/news_12197_09.jpg"
 draft: false
 ---
 
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/news_12197_09-1.jpg)
-
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/news_12197_09.jpg)
+{{< gallery >}}
+  <img src="/images/thoughts-fujifilm-gfx100rf/news_12197_09-1.jpg" class="grid-w50 md:grid-w50 xl:grid-w50" />
+  <img src="/images/thoughts-fujifilm-gfx100rf/news_12197_09.jpg" class="grid-w50 md:grid-w50 xl:grid-w50" />
+{{< /gallery >}}
 
 Fujifilm has recently announced its first ever medium format fixed lens camera, the GFX100RF. (For the record, RF = "Rangefinder style + Fixed lens".) Priced at $4899 USD, it is also one of the least expensive (relatively speaking) medium format digital cameras on the market. The [press release](https://www.fujifilm.com/jp/en/news/hq/12197?ref=echenique.com) issued by Fuji contains links to all of the technical details and marketing fluff surrounding this interesting, but very niche camera.
 
@@ -45,9 +46,10 @@ My travel photo kit is the Fuji X100VI + Fuji Wide/Tele Adapters, EF-X20 Flash, 
 
 Another interesting feature is the addition of an aspect ratio dial. Following logically from the crop zoom approach, the aspect ratio dial allows you to switch between the aspects various classic Fuji cameras. JPEGs and HEIF files are hard cropped to the selected aspect ratio, but RAW files simply have the crop layered on and it can be modified in post.
 
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/gfx-100-rf-aspect-ratio-dial-jpeg.jpg)
-
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/6-2aspect-ratio-dital-scaled-min.png)
+{{< gallery >}}
+  <img src="/images/thoughts-fujifilm-gfx100rf/gfx-100-rf-aspect-ratio-dial-jpeg.jpg" class="grid-w50 md:grid-w50 xl:grid-w50" />
+  <img src="/images/thoughts-fujifilm-gfx100rf/6-2aspect-ratio-dital-scaled-min.png" class="grid-w50 md:grid-w50 xl:grid-w50" />
+{{< /gallery >}}
 
 Wrap up (for now):
 
@@ -61,11 +63,11 @@ My local camera dealer ([AVC Photo](https://avcstore.com/?ref=echenique.com) in 
 
 Fuji has done their homework with this camera. The lack of IBIS and mediocre lens speed (f4) is nicely offset by exposure profiles that favor keeping the minimum shutter speed in the automatic modes to 1/125 of a second. This, coupled with the excellent leaf shutter from the X100 series, does help mitigate hand movement.
 
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1553.jpg)
-
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1552.jpg)
-
-![Thoughts: Fujifilm GFX100RF](/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1554-enhanced-nr-1.jpg)
+{{< gallery >}}
+  <img src="/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1553.jpg" class="grid-w50 md:grid-w33 xl:grid-w33" />
+  <img src="/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1552.jpg" class="grid-w50 md:grid-w33 xl:grid-w33" />
+  <img src="/images/thoughts-fujifilm-gfx100rf/gfx100rf-20250404-1554-enhanced-nr-1.jpg" class="grid-w100 md:grid-w33 xl:grid-w33" />
+{{< /gallery >}}
 
 Another fun feature I tried was the digital zoom and the aspect ratio dial. The image above was shot at 65:24 aspect ratio (the same ratio as the Fuji TX-1/Hasselblad Xpan) and makes for a quick one-shot panorama without the hassle of the barrel distortion created by panorama modes that involve sweeping the camera. Also, if you record in raw, the crops are an overlay and can be altered or removed in post-production. Please note that raw files are full sized (200 MB) regardless of crop, aspect ratio, or film simulation used. JPEGs and HEIF files are permanently cropped or filtered.
 
