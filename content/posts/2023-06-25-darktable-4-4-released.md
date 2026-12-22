@@ -1,16 +1,24 @@
-Title: darktable 4.4 released
-Date: 2023-06-25 20:57
-Author: Carlos Echenique
-Category: Photo News
-Tags: darktable, software
-Slug: darktable-4-4-released
-Cover: images/darktable-4-4-released/darktable-icon-2.png
-Summary: Darktable, the powerful open-source photography workflow software, has recently unveiled its latest major release, darktable 4.4.0.
-![darktable 4.4 released]({static}/images/darktable-4-4-released/screenshot_2023-06-25-16-40-21_17892.png)
+---
+title: "darktable 4.4 released"
+date: 2023-06-25T20:57:00
+slug: "darktable-4-4-released"
+categories:
+  - "Photo News"
+tags:
+  - "darktable"
+  - "software"
+authors:
+  - "carlos-echenique"
+summary: "Darktable, the powerful open-source photography workflow software, has recently unveiled its latest major release, darktable 4.4.0."
+featureimage: "/images/darktable-4-4-released/darktable-icon-2.png"
+draft: false
+---
+
+![darktable 4.4 released](/images/darktable-4-4-released/screenshot_2023-06-25-16-40-21_17892.png)
 
 ## Introduction:
 
-![darktable 4.4 released]({static}/images/darktable-4-4-released/darktable-icon-2.png)
+![darktable 4.4 released](/images/darktable-4-4-released/darktable-icon-2.png)
 
 Darktable, the powerful open-source photography workflow software, has recently unveiled its latest major release, darktable 4.4.0. Packed with exciting features and improvements, this update aims to provide photographers with even greater control over their image editing and management. In this blog post, we'll explore the key highlights of darktable 4.4.0 and how they enhance the user experience.
 

@@ -1,14 +1,25 @@
-Title: heif: the new jpeg or raw?
-Date: 2023-07-24 16:06
-Author: Carlos Echenique
-Category: Editorial
-Tags: darktable, fuji, heif, x-h2, x-t5
-Slug: heif-the-new-jpeg-or-raw
-Cover: images/heif-the-new-jpeg-or-raw/hif.png
-Summary: Does the High Efficiency Image Format have the chops to dethrone JPEG as the standard for in-camera processed images?
-![heif: the new jpeg or raw?]({static}/images/heif-the-new-jpeg-or-raw/xt5.png)
+---
+title: "heif: the new jpeg or raw?"
+date: 2023-07-24T16:06:00
+slug: "heif-the-new-jpeg-or-raw"
+categories:
+  - "Editorial"
+tags:
+  - "darktable"
+  - "fuji"
+  - "heif"
+  - "x-h2"
+  - "x-t5"
+authors:
+  - "carlos-echenique"
+summary: "Does the High Efficiency Image Format have the chops to dethrone JPEG as the standard for in-camera processed images?"
+featureimage: "/images/heif-the-new-jpeg-or-raw/hif.png"
+draft: false
+---
 
-![heif: the new jpeg or raw?]({static}/images/heif-the-new-jpeg-or-raw/hif.png)
+![heif: the new jpeg or raw?](/images/heif-the-new-jpeg-or-raw/xt5.png)
+
+![heif: the new jpeg or raw?](/images/heif-the-new-jpeg-or-raw/hif.png)
 
 Since the dawn of the graphical user interface, computer users were always on a quest to show better images on their screens. The problem was image file size. Back in the early 90's, you were quite the techno-hipster if you had a 28kbps dial up connection and had connections with the US Defense Department if you had something faster. This is an IV drip compared to the multi-gigabit data torrents available to many consumers these days. Since getting a fatter connection was financially out of the question for most, the IEEE formed the Joint Photographic Engineering Group to figure out how to make high-color, high-resolution images much smaller than their TIFF counterparts. Working like badgers, the group published their specification and the JPEG file format was born. However, the spec is not a panacea and while it is ubiquitous, it has several well known shortcomings.
 

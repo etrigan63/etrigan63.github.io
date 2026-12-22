@@ -1,12 +1,17 @@
-# Python / Pelican
-__pycache__/
-*.py[cod]
-output/
-cache/
-*.egg-info/
-.venv/
-venv/
+# Hugo
+/public/
+/resources/_gen/
+.hugo_build.lock
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Old Pelican (kept locally if any)
+/output/
+__pycache__/
+*.py[cod]

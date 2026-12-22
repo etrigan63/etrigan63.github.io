@@ -1,5 +1,13 @@
-Title: privacy policy
-Slug: privacy-policy
+---
+title: "privacy policy"
+slug: "privacy-policy"
+showDate: false
+showAuthor: false
+showReadingTime: false
+showPagination: false
+draft: false
+---
+
 ## Who we are
 
 **Suggested text:** Our website address is: https://www.echenique.com.

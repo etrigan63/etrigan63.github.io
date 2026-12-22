@@ -1,6 +1,14 @@
-Title: about me
-Slug: about-me
-![Portrait of Carlos Echenique]({static}/images/about-me/me.jpg)
+---
+title: "about me"
+slug: "about-me"
+showDate: false
+showAuthor: false
+showReadingTime: false
+showPagination: false
+draft: false
+---
+
+![Portrait of Carlos Echenique](/images/about-me/me.jpg)
 
 Carlos Echenique is a photographer with wide-ranging tastes - conceptual portraits, cinematic portraits, landscapes, and travel just to name a few. His works have been on display at the Coral Gables Museum, the Futurama Galleries, and the Miami-Dade Public Library. His photos have been published in *Art District News* and was the cover article on the December 2018 issue of *The Linux Journal.* He was an official photographer for the *International Ballet Festival*, the University of Miami Frost School of Music, as well as the artist group *7 plus 1*. He has taught photography to middle school children and adults for over five years. He holds a Bachelor's of Science in Computer Science and a Master's of Science in Management of Information Systems. He is a self-taught photographer who started at age 12.
 

@@ -1,12 +1,21 @@
-Title: darktable 4.6 released
-Date: 2024-01-05 03:41
-Author: Carlos Echenique
-Category: Photo News
-Tags: darktable, press release, software
-Slug: darktable-4-6-released
-Cover: images/darktable-4-6-released/darktable-icon-1.png
-Summary: On December 21, 2023 darktable 4.6 was released to the public. The following is a summary of the main features added to darktable 4.6. Please see the user manual for more details of the individual 
-![darktable 4.6 released]({static}/images/darktable-4-6-released/darktable-icon-1.png)
+---
+title: "darktable 4.6 released"
+date: 2024-01-05T03:41:00
+slug: "darktable-4-6-released"
+categories:
+  - "Photo News"
+tags:
+  - "darktable"
+  - "press release"
+  - "software"
+authors:
+  - "carlos-echenique"
+summary: "On December 21, 2023 darktable 4.6 was released to the public. The following is a summary of the main features added to darktable 4.6. Please see the user manual for more details of the individual"
+featureimage: "/images/darktable-4-6-released/darktable-icon-1.png"
+draft: false
+---
+
+![darktable 4.6 released](/images/darktable-4-6-released/darktable-icon-1.png)
 
 On December 21, 2023 *darktable 4.6* was released to the public.
 

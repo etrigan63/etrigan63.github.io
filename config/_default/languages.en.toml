@@ -1,0 +1,23 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "echenique dot com"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  # logo = "img/logo.png"
+  description = "Thoughts, stories and ideas."
+  # copyright = ""
+
+[params.author]
+  name = "Carlos Echenique"
+  image = "img/author.jpg"
+  headline = "Thoughts, stories and ideas."
+  bio = "Photographer and retired IT professional. I write about photography, gear, and the occasional tech rabbit hole."
+  links = [
+    { github = "https://github.com/etrigan63" },
+  ]
